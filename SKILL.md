@@ -1,5 +1,7 @@
 ---
 name: elementary-science-fair-topic-evaluator
+metadata:
+  version: 1.0.0
 description: "Batch-evaluate elementary-school science-fair topic proposals stored as Markdown files. Use when asked to scan a folder tree of .md research ideas, extract structured proposal data, group related topics, score and risk-adjust them, and create a readable offline HTML dashboard with interactive visualizations and recommendations without modifying source Markdown files."
 ---
 
